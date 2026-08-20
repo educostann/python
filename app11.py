@@ -1,6 +1,8 @@
-#exercicio 12 aula 07
-p = float(input("Enter the principal amount: "))
+#exercicio 11 aula 07
+largura = float(input("Digite a largura da parede em metros: "))
+altura = float(input("Digite a altura da parede em metros: "))
 
-n = p - (p*5/100)
+area = largura * altura
+tinta = area / 2
 
-print (f'The amount after a 5% discount is: {n:.2f}')
+print(f'a area da parede é {area:.2f}m² e a quantidade de tinta necessária para pinta-la é {tinta:.2f}l')

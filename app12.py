@@ -1,4 +1,6 @@
-salario = float(input("Enter the salary: "))
+#exercicio 12 aula 07
+p = float(input("Enter the principal amount: "))
 
-ns = salario + (salario * 10 / 100)
-print (f"The new salary after a 10% increase is: {ns:.2f}") 
+n = p - (p*5/100)
+
+print (f'The amount after a 5% discount is: {n:.2f}')
